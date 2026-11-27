@@ -14,9 +14,9 @@ El objetivo no es solo llegar a root — es entender el *por qué* de cada paso.
 | DockerLabs | 3 |
 | The Hacker Labs | 0 |
 | HackTheBox | 0 |
-| VulnHub | 4 |
+| VulnHub | 5 |
 | Otras | 15 |
-| **Total** | **22** |
+| **Total** | **23** |
 
 ---
 
@@ -32,6 +32,7 @@ Cajas y entornos completos: reconocimiento, enumeración y una cadena de varios 
 | SickOs 1.1 | VulnHub | 🟡 Media | Pivoting vía Squid Proxy · Gobuster · Descubrimiento de puertos internos vía proxy · ShellShock (CVE-2014-6271) · Reverse shell | [writeup](./vulnhub/sickos-1.1/writeup.md) |
 | IA: Tornado | VulnHub | 🟡 Media | Gobuster · Info disclosure (listado de directorio Apache + comentario HTML) · SQL Truncation Attack · OS Command Injection · Reverse shell | [writeup](./vulnhub/tornado/writeup.md) |
 | Pluck: 1 | VulnHub | 🟡 Media | LFI (php://filter) · Info disclosure en /etc/passwd · Exfiltración vía TFTP · Claves SSH filtradas · Escape de Pdmenu (GTFOBins vi) · CVE-2016-1531 (Exim SUID) | [writeup](./vulnhub/pluck/writeup.md) |
+| IMF: 1 | VulnHub | 🟡 Media | Decodificación en cadena (JS/base64/QR) · Bypass de login (array en password) · Blind SQLi automatizada · Bypass de WAF (ofuscación hex) · xinetd como root · Buffer overflow (gets) · Shellcode con msfvenom | [writeup](./vulnhub/imf/writeup.md) |
 | File Upload Abuse | File Upload Vulnerability Scenarios | 🟡 Medio | Blacklist de extensión (.php5/.pht) · Bypass Content-Type · MAX_FILE_SIZE · Magic bytes (GIF/JPEG) · Subida de .htaccess · Doble extensión · Gobuster | [writeup](./file-upload-abuse/writeup.md) |
 | crAPI | OWASP crAPI | 🟡 Medio | OTP brute force · Mass Assignment · Business Logic Flaw · NoSQL Injection · BOLA/IDOR | [writeup](./owasp-crapi/writeup.md) |
 
