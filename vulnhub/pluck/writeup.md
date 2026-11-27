@@ -1,5 +1,5 @@
 # Pluck: 1 — VulnHub
-**Dificultad:** No especificada por el autor en VulnHub (consultar la ficha) | **SO:** Linux (Ubuntu 16.10 "Yakkety Yak") | **Fecha:** 2026-11-27 | **Autor:** krinoxx | **Plataforma:** [VulnHub (Ryan Oberto)](https://www.vulnhub.com/entry/pluck-1,178/)
+**Dificultad:** Media | **SO:** Linux (Ubuntu 16.10 "Yakkety Yak") | **Fecha:** 2026-11-27 | **Autor:** krinoxx | **Plataforma:** [VulnHub (Ryan Oberto)](https://www.vulnhub.com/entry/pluck-1,178/)
 
 ## Índice
 - [Reconocimiento](#reconocimiento)
