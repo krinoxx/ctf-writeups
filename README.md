@@ -14,9 +14,9 @@ El objetivo no es solo llegar a root — es entender el *por qué* de cada paso.
 | DockerLabs | 3 |
 | The Hacker Labs | 0 |
 | HackTheBox | 0 |
-| VulnHub | 7 |
+| VulnHub | 8 |
 | Otras | 15 |
-| **Total** | **25** |
+| **Total** | **26** |
 
 ---
 
@@ -37,6 +37,7 @@ Cajas y entornos completos: reconocimiento, enumeración y una cadena de varios 
 | File Upload Abuse | File Upload Vulnerability Scenarios | 🟡 Medio | Blacklist de extensión (.php5/.pht) · Bypass Content-Type · MAX_FILE_SIZE · Magic bytes (GIF/JPEG) · Subida de .htaccess · Doble extensión · Gobuster | [writeup](./file-upload-abuse/writeup.md) |
 | crAPI | OWASP crAPI | 🟡 Medio | OTP brute force · Mass Assignment · Business Logic Flaw · NoSQL Injection · BOLA/IDOR | [writeup](./owasp-crapi/writeup.md) |
 | Infovore | VulnHub | 🟡 Media | LFI (parámetro `filename`) · Race condition LFI + phpinfo · Reverse shell · Crackeo de passphrase de clave DSA (ssh2john + John) · Reutilización de credenciales · SSH con clave privada · Escape de contenedor vía grupo docker (SUID bash) | [writeup](./vulnhub/infovore/writeup.md) |
+| Presidential | VulnHub | 🟠 Media/Difícil | gobuster con extensiones de backup · Filtrado de credenciales (config.php.bak) · phpMyAdmin 4.8.1 LFI (CVE-2018-12613) · Envenenamiento de sesión PHP (RCE) · Reverse shell · Crackeo de hash bcrypt (John) · SSH · Abuso de capability cap_dac_read_search (tarS) · Clave SSH privada | [writeup](./vulnhub/presidential/writeup.md) |
 
 ---
 
