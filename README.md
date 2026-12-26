@@ -13,10 +13,10 @@ El objetivo no es solo llegar a root — es entender el *por qué* de cada paso.
 |------------|-----------|
 | DockerLabs | 3 |
 | The Hacker Labs | 0 |
-| HackTheBox | 0 |
+| HackTheBox | 1 |
 | VulnHub | 9 |
 | Otras | 15 |
-| **Total** | **27** |
+| **Total** | **28** |
 
 ---
 
@@ -39,6 +39,7 @@ Cajas y entornos completos: reconocimiento, enumeración y una cadena de varios 
 | Infovore | VulnHub | 🟡 Media | LFI (parámetro `filename`) · Race condition LFI + phpinfo · Reverse shell · Crackeo de passphrase de clave DSA (ssh2john + John) · Reutilización de credenciales · SSH con clave privada · Escape de contenedor vía grupo docker (SUID bash) | [writeup](./vulnhub/infovore/writeup.md) |
 | Presidential | VulnHub | 🟠 Media/Difícil | gobuster con extensiones de backup · Filtrado de credenciales (config.php.bak) · phpMyAdmin 4.8.1 LFI (CVE-2018-12613) · Envenenamiento de sesión PHP (RCE) · Reverse shell · Crackeo de hash bcrypt (John) · SSH · Abuso de capability cap_dac_read_search (tarS) · Clave SSH privada | [writeup](./vulnhub/presidential/writeup.md) |
 | Symfonos: 6.1 | VulnHub | 🟠 Media/Difícil | Enumeración de usuarios SSH (CVE-2018-15473) · gobuster · XSS almacenada + CSRF (creación de admin) en Flyspray · Filtrado de credenciales de Gitea en ticket · Repos Git privados · preg_replace con modificador /e (RCE) · API en Go (JWT) para inyectar el payload · Webshell · Reverse shell · sudo misconfiguration (go run, GTFOBins) | [writeup](./vulnhub/symfonos-6.1/writeup.md) |
+| Cap | HackTheBox | 🟢 Fácil | IDOR · Credenciales en PCAP · Linux Capabilities | [writeup](./hackthebox/facil/cap/writeup.md) |
 
 ---
 
