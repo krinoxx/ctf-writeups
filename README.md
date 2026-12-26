@@ -14,9 +14,9 @@ El objetivo no es solo llegar a root — es entender el *por qué* de cada paso.
 | DockerLabs | 3 |
 | The Hacker Labs | 0 |
 | HackTheBox | 0 |
-| VulnHub | 6 |
+| VulnHub | 7 |
 | Otras | 15 |
-| **Total** | **24** |
+| **Total** | **25** |
 
 ---
 
@@ -36,6 +36,7 @@ Cajas y entornos completos: reconocimiento, enumeración y una cadena de varios 
 | Casino Royale: 1 | VulnHub | 🟡 Media | Insecure Cookie Handling · Blind SQLi time-based (pwntools) · Dominio virtual · CSRF (Snowfox CMS) vía ingeniería social por SMTP · XXE (/etc/passwd) · Fuerza bruta FTP (Hydra) · Bypass de subida (.php3) · Webshell · Reutilización de credenciales · SUID con ruta relativa (run.sh) | [writeup](./vulnhub/casino-royale/writeup.md) |
 | File Upload Abuse | File Upload Vulnerability Scenarios | 🟡 Medio | Blacklist de extensión (.php5/.pht) · Bypass Content-Type · MAX_FILE_SIZE · Magic bytes (GIF/JPEG) · Subida de .htaccess · Doble extensión · Gobuster | [writeup](./file-upload-abuse/writeup.md) |
 | crAPI | OWASP crAPI | 🟡 Medio | OTP brute force · Mass Assignment · Business Logic Flaw · NoSQL Injection · BOLA/IDOR | [writeup](./owasp-crapi/writeup.md) |
+| Infovore | VulnHub | 🟡 Media | LFI (parámetro `filename`) · Race condition LFI + phpinfo · Reverse shell · Crackeo de passphrase de clave DSA (ssh2john + John) · Reutilización de credenciales · SSH con clave privada · Escape de contenedor vía grupo docker (SUID bash) | [writeup](./vulnhub/infovore/writeup.md) |
 
 ---
 
