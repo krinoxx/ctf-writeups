@@ -1,6 +1,8 @@
 # Symfonos: 6.1 — VulnHub
 
-**Dificultad:** 🟠 Media/Difícil | **SO:** Linux (CentOS) | **Fecha:** 01/12/2026 | **Autor:** krinoxx | **Plataforma:** [Symfonos: 6.1 (VulnHub)](https://www.vulnhub.com/entry/symfonos-61,458/)
+<img src="../../img/writeups/vulnhub-symfonos-6-1.svg" width="100%" alt="Symfonos: 6.1">
+
+**Dificultad:** Media/Difícil | **SO:** Linux (CentOS) | **Fecha:** 01/12/2026 | **Autor:** krinoxx | **Plataforma:** [Symfonos: 6.1 (VulnHub)](https://www.vulnhub.com/entry/symfonos-61,458/)
 
 Última de la serie Symfonos de Zayotic. La propia máquina avisa de que hay que encontrar el "talón de Aquiles" del atacante, y el hilo conductor es justo ese: un usuario llamado `achilles`. La cadena empieza en un gestor de tareas **Flyspray** desactualizado, donde una **XSS almacenada en el perfil** se encadena con un **CSRF** para crear una cuenta de administrador sin credenciales. Como admin aparece un ticket con las credenciales de **Gitea**, y dentro de los repos privados de `achilles` está el código fuente de un blog PHP con un `preg_replace()` con el modificador `/e` (ejecución de código como `eval`) y el de una **API en Go** que escribe esos mismos datos en la base de datos. Combinando ambos se consigue **RCE** subiendo una webshell, se obtiene una shell como `apache` y, tras acceder como `achilles`, un `sudo` mal configurado sobre `go run` (técnica de GTFOBins) da la escalada final a root.
 

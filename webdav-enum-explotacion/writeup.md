@@ -1,4 +1,7 @@
 # Explotación de servidor WebDAV mal configurado — [bytemark/webdav (BytemarkHosting)](https://github.com/BytemarkHosting/docker-webdav)
+
+<img src="../img/writeups/webdav-enum-explotacion.svg" width="100%" alt="WebDAV Auth Bypass">
+
 **Dificultad:** Fácil | **SO:** Linux (contenedor Apache/WebDAV) | **Fecha:** Octubre 2026 | **Autor:** krinoxx | **Plataforma:** [bytemark/webdav (BytemarkHosting)](https://hub.docker.com/r/bytemark/webdav)
 
 ## Índice

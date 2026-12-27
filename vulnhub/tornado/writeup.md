@@ -1,5 +1,7 @@
 # IA: Tornado — VulnHub
 
+<img src="../../img/writeups/vulnhub-tornado.svg" width="100%" alt="IA: Tornado">
+
 **Dificultad:** Media | **SO:** Linux (Debian) | **Fecha:** Octubre 2026 | **Autor:** krinoxx | **Plataforma:** [IA: Tornado (VulnHub)](https://www.vulnhub.com/entry/ia-tornado,639/)
 
 ## Índice

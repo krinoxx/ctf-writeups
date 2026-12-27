@@ -1,4 +1,7 @@
 # File Upload Vulnerability Scenarios – Multi-Bypass — file_upload_vulnerability_scenarios
+
+<img src="../img/writeups/file-upload-abuse.svg" width="100%" alt="File Upload Abuse">
+
 **Dificultad:** Media | **SO:** Linux (contenedor Docker, PHP/Apache) | **Fecha:** 26/09/2026 | **Autor:** krinoxx | **Plataforma:** [file_upload_vulnerability_scenarios (moeinfatehi)](https://github.com/moeinfatehi/file_upload_vulnerability_scenarios)
 
 ## Índice

@@ -1,4 +1,7 @@
 # Deserialización Pickle en Python (RCE) — skf-labs
+
+<img src="../img/writeups/des-pickle-skf-labs.svg" width="100%" alt="Deserialización Pickle">
+
 **Dificultad:** Fácil | **SO:** Linux (contenedor) | **Fecha:** Octubre 2026 | **Autor:** krinoxx | **Plataforma:** [skf-labs (blabla1337)](https://github.com/blabla1337/skf-labs)
 
 ## Índice

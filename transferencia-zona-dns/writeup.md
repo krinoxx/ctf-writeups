@@ -1,4 +1,7 @@
 # DNS Zone Transfer — Laboratorio local en Docker
+
+<img src="../img/writeups/transferencia-zona-dns.svg" width="100%" alt="DNS Zone Transfer">
+
 **Dificultad:** Muy fácil | **SO:** Linux (contenedor Docker, BIND) | **Fecha:** 2026-10-03 | **Autor:** krinoxx | **Plataforma:** Vulhub
 
 ## Índice

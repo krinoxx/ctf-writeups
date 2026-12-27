@@ -1,4 +1,7 @@
 # Mass Assignment — OWASP Juice Shop
+
+<img src="../img/writeups/mass-assignment-juice-shop.svg" width="100%" alt="Mass Assignment">
+
 **Dificultad:** Fácil | **SO:** N/A (aplicación web en contenedor Docker) | **Fecha:** Octubre 2026 | **Autor:** krinoxx | **Plataforma:** [OWASP Juice Shop (OWASP)](https://github.com/juice-shop/juice-shop)
 
 ## Índice

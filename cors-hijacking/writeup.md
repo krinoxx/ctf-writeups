@@ -1,4 +1,7 @@
 # CORS Hijacking — SKF Labs
+
+<img src="../img/writeups/cors-hijacking.svg" width="100%" alt="CORS Hijacking">
+
 **Dificultad:** Fácil | **SO:** Docker (Linux) | **Fecha:** 14/10/2026 | **Autor:** krinoxx | **Plataforma:** [skf-labs (blabla1337)](https://github.com/blabla1337/skf-labs)
 
 ## Índice

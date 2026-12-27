@@ -1,4 +1,7 @@
 # JWT — SKF Labs
+
+<img src="../img/writeups/jwt-skf-labs.svg" width="100%" alt="JWT">
+
 **Dificultad:** Fácil | **SO:** N/A (laboratorio web en Node.js) | **Fecha:** 18/10/2026 | **Autor:** krinoxx | **Plataforma:** [SKF Labs (blabla1337)](https://github.com/blabla1337/skf-labs)
 
 ## Índice

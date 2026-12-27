@@ -1,5 +1,7 @@
 # crAPI — Abuso de APIs
 
+<img src="../img/writeups/owasp-crapi.svg" width="100%" alt="crAPI">
+
 **Dificultad:** Media | **SO:** Linux (contenedores Docker) | **Fecha:** 25/09/2026 | **Autor:** krinoxx | **Plataforma:** [github.com/OWASP/crAPI](https://github.com/OWASP/crAPI)
 
 ## Índice

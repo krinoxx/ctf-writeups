@@ -1,4 +1,7 @@
 # Session Puzzling — OWASP SKF Labs
+
+<img src="../img/writeups/session-puzzling-skf-labs.svg" width="100%" alt="Session Puzzling">
+
 **Dificultad:** Media | **SO:** Linux (contenedor Docker) | **Fecha:** 17/10/2026 | **Autor:** krinoxx | **Plataforma:** [owasp-skf-lab (blabla1337)](https://github.com/blabla1337/owasp-skf-lab)
 
 ## Índice

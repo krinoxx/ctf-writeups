@@ -1,6 +1,8 @@
 # Cap — HackTheBox
 
-**Dificultad:** 🟢 Fácil | **SO:** Linux (Ubuntu 20.04) | **Fecha:** 26/12/2026 | **Autor:** krinoxx | **Plataforma:** [Cap (HackTheBox)](https://app.hackthebox.com/machines/Cap)
+<img src="../../../img/writeups/hackthebox-facil-cap.svg" width="100%" alt="Cap">
+
+**Dificultad:** Fácil | **SO:** Linux (Ubuntu 20.04) | **Fecha:** 26/12/2026 | **Autor:** krinoxx | **Plataforma:** [Cap (HackTheBox)](https://app.hackthebox.com/machines/Cap)
 
 Máquina fácil de HackTheBox centrada en un fallo clásico de control de acceso (**IDOR**) en una aplicación web de monitorización de red hecha con Flask/Gunicorn. El panel permite a cualquier usuario autenticado capturar y descargar tráfico de red propio, pero no comprueba que el identificador de la captura pedida pertenezca al usuario que la solicita: pidiendo la captura `0` se obtiene la primerísima captura hecha en la máquina, realizada por un administrador, que contiene en texto claro una sesión FTP con las credenciales del usuario `nathan`. Con esas credenciales se entra por SSH y se obtiene la flag de usuario. La escalada a root se apoya en una capability de Linux (`cap_setuid`) mal asignada al binario `python3.8`, que permite invocar `setuid(0)` y obtener una shell como root directamente, sin necesidad de ningún exploit de kernel.
 

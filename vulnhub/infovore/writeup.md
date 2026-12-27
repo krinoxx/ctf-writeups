@@ -1,5 +1,7 @@
 # Infovore — VulnHub
 
+<img src="../../img/writeups/vulnhub-infovore.svg" width="100%" alt="Infovore">
+
 **Dificultad:** Media (easy-intermediate) | **SO:** Linux (Debian 8) | **Fecha:** 2026-12-08 | **Autor:** krinoxx | **Plataforma:** [VulnHub (@theart42 & @4nqr34z)](https://www.vulnhub.com/entry/infovore-1,496/)
 
 Máquina que, como dice su propia descripción, enseña a *explotar funciones de PHP de apariencia inocente y a administradores de sistemas vagos*. El nombre lo dice todo: **Infovore** ("devorador de información"). La cadena arranca con un **LFI** y un `info.php` (phpinfo) expuesto que, combinados, permiten la clásica **race condition LFI + phpinfo** para colar una webshell en un fichero temporal. A partir de ahí: reverse shell como `www-data` dentro de un **contenedor Docker**, crackeo de la passphrase de una clave DSA olvidada, salto al host por SSH y, finalmente, escalada a root abusando del **grupo `docker`**.

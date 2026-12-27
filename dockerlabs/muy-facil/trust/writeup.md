@@ -1,5 +1,7 @@
 # Trust — DockerLabs
- 
+
+<img src="../../../img/writeups/dockerlabs-muy-facil-trust.svg" width="100%" alt="Trust">
+
 **Dificultad:** Muy fácil | **SO:** Linux | **Fecha:** 2026-04-06  
 **Autor del writeup:** [krinoxx](https://github.com/krinoxx)  
 **Plataforma:** [DockerLabs](https://dockerlabs.es)

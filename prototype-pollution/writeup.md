@@ -1,4 +1,7 @@
 # Prototype Pollution — skf-labs
+
+<img src="../img/writeups/prototype-pollution.svg" width="100%" alt="Prototype Pollution">
+
 **Dificultad:** Fácil | **SO:** Linux | **Fecha:** 03/10/2026 | **Autor:** krinoxx | **Plataforma:** [skf-labs (blabla1337)](https://github.com/blabla1337/skf-labs)
 
 ## Índice

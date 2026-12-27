@@ -1,5 +1,7 @@
 # BreakMySSH — DockerLabs
- 
+
+<img src="../../../img/writeups/dockerlabs-muy-facil-breakmyssh.svg" width="100%" alt="BreakMySSH">
+
 **Dificultad:** Muy fácil | **SO:** Linux | **Fecha:** 2026-04-03  
 **Autor del writeup:** [krinoxx](https://github.com/krinoxx)  
 **Plataforma:** [DockerLabs](https://dockerlabs.es)

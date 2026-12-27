@@ -1,4 +1,7 @@
 # Race Condition — SKF Labs
+
+<img src="../img/writeups/race-condition-skf-labs.svg" width="100%" alt="Race Condition">
+
 **Dificultad:** Media | **SO:** Linux (entorno local) | **Fecha:** 19 de octubre de 2026 | **Autor:** krinoxx | **Plataforma:** [skf-labs (blabla1337)](https://github.com/blabla1337/skf-labs)
 
 ## Índice

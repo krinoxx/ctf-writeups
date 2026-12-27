@@ -1,6 +1,8 @@
 # Lame — HackTheBox
 
-**Dificultad:** 🟢 Fácil | **SO:** Linux (Debian, según huella `smb-os-discovery`: Samba 3.0.20-Debian) | **Fecha:** 27/12/2026 | **Autor:** krinoxx | **Plataforma:** [Lame (HackTheBox)](https://app.hackthebox.com/machines/Lame)
+<img src="../../../img/writeups/hackthebox-facil-lame.svg" width="100%" alt="Lame">
+
+**Dificultad:** Fácil | **SO:** Linux (Debian, según huella `smb-os-discovery`: Samba 3.0.20-Debian) | **Fecha:** 27/12/2026 | **Autor:** krinoxx | **Plataforma:** [Lame (HackTheBox)](https://app.hackthebox.com/machines/Lame)
 
 Máquina fácil y clásica de HackTheBox que no expone ningún servicio web: toda la superficie de ataque está en FTP, SSH, Samba (SMB) y `distccd`. El vector de entrada real es una vulnerabilidad de inyección de comandos en la opción `username map script` de Samba (conocida como **CVE-2007-2447**), explotable de forma remota y no autenticada a través del módulo de Metasploit `exploit/multi/samba/usermap_script`. Al ejecutarse el proceso Samba vulnerable como root, la explotación entrega una shell de root directamente, sin necesidad de ninguna fase adicional de escalada de privilegios.
 

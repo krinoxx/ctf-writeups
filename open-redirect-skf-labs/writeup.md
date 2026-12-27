@@ -1,4 +1,7 @@
 # Open Redirect — SKF Labs
+
+<img src="../img/writeups/open-redirect-skf-labs.svg" width="100%" alt="Open Redirect">
+
 **Dificultad:** Progresiva (fácil → difícil) | **SO:** Linux (Node.js/Express) | **Fecha:** 04/10/2026 | **Autor:** krinoxx | **Plataforma:** [skf-labs (blabla1337)](https://github.com/blabla1337/skf-labs)
 
 ## Índice

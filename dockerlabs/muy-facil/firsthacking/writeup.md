@@ -1,5 +1,7 @@
 # Firsthacking — DockerLabs
- 
+
+<img src="../../../img/writeups/dockerlabs-muy-facil-firsthacking.svg" width="100%" alt="Firsthacking">
+
 **Dificultad:** Muy fácil | **SO:** Linux | **Fecha:** 2026-03-31  
 **Autor del writeup:** [krinoxx](https://github.com/krinoxx)  
 **Plataforma:** [DockerLabs](https://dockerlabs.es)

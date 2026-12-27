@@ -1,6 +1,8 @@
 # Blue — HackTheBox
 
-**Dificultad:** 🟢 Fácil | **SO:** Windows (Windows 7 Professional 7601 Service Pack 1, según `smb-os-discovery`: computer name `haris-PC`, workgroup `WORKGROUP`) | **Fecha:** 27/12/2026 | **Autor:** krinoxx | **Plataforma:** [Blue (HackTheBox)](https://app.hackthebox.com/machines/Blue)
+<img src="../../../img/writeups/hackthebox-facil-blue.svg" width="100%" alt="Blue">
+
+**Dificultad:** Fácil | **SO:** Windows (Windows 7 Professional 7601 Service Pack 1, según `smb-os-discovery`: computer name `haris-PC`, workgroup `WORKGROUP`) | **Fecha:** 27/12/2026 | **Autor:** krinoxx | **Plataforma:** [Blue (HackTheBox)](https://app.hackthebox.com/machines/Blue)
 
 Máquina fácil y clásica de HackTheBox que no expone ningún servicio web: toda la superficie de ataque visible está en los puertos de red de Windows (RPC, NetBIOS, SMB). El vector de entrada es **MS17-010 / EternalBlue** (**CVE-2017-0143**), una vulnerabilidad crítica de ejecución remota de código en servidores SMBv1 de Windows, explotable de forma no autenticada con el módulo de Metasploit `exploit/windows/smb/ms17_010_eternalblue`. Al tratarse de una vulnerabilidad del propio kernel/driver SMB, la explotación entrega directamente una sesión de Meterpreter con privilegios de `NT AUTHORITY\SYSTEM`, sin necesidad de ninguna fase adicional de escalada de privilegios.
 

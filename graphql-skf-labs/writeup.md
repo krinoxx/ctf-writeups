@@ -1,4 +1,7 @@
 # GraphQL — IDOR, Introspection & Mutations — skf-labs
+
+<img src="../img/writeups/graphql-skf-labs.svg" width="100%" alt="GraphQL">
+
 **Dificultad:** Media | **SO:** N/A (aplicación web Node.js, ejecutada localmente) | **Fecha:** 2026-10-22 | **Autor:** krinoxx | **Plataforma:** [skf-labs (blabla1337)](https://github.com/blabla1337/skf-labs)
 
 ## Índice

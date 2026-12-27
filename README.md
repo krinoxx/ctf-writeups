@@ -1,99 +1,104 @@
-# CTF Writeups ⚔️
+<img src="img/cabecera.svg" width="100%" alt="CTF Writeups de Krinoxx">
 
-Writeups de las máquinas y laboratorios que voy resolviendo en distintas plataformas de hacking ético.
+# CTF Writeups
 
-Cada writeup documenta el proceso completo: reconocimiento, enumeración, explotación, escalada de privilegios (cuando aplica) y lecciones aprendidas.
-El objetivo no es solo llegar a root — es entender el *por qué* de cada paso.
+Aquí subo las máquinas y los laboratorios que voy resolviendo, con las capturas y los comandos que usé en cada uno. Al final apunto lo que me llevo como atacante y cómo se arreglaría.
 
----
+Pincha en una tarjeta para abrir su writeup. Si buscas una técnica concreta, abajo están todos en una tabla.
 
-## 📊 Progreso
+<!-- tarjetas -->
+## HackTheBox
 
-| Plataforma | Resueltas |
-|------------|-----------|
-| DockerLabs | 3 |
-| The Hacker Labs | 0 |
-| HackTheBox | 3 |
-| VulnHub | 9 |
-| Otras | 15 |
-| **Total** | **30** |
+<p>
+<a href="./hackthebox/facil/cap/writeup.md"><img src="img/tarjetas/hackthebox-facil-cap.svg" width="49%" alt="Cap, fácil"></a>
+<a href="./hackthebox/facil/lame/writeup.md"><img src="img/tarjetas/hackthebox-facil-lame.svg" width="49%" alt="Lame, fácil"></a>
+<a href="./hackthebox/facil/blue/writeup.md"><img src="img/tarjetas/hackthebox-facil-blue.svg" width="49%" alt="Blue, fácil"></a>
+</p>
 
----
+## VulnHub
 
-## 📁 Índice de máquinas
+<p>
+<a href="./vulnhub/sickos-1.1/writeup.md"><img src="img/tarjetas/vulnhub-sickos-1-1.svg" width="49%" alt="SickOs 1.1, media"></a>
+<a href="./vulnhub/tornado/writeup.md"><img src="img/tarjetas/vulnhub-tornado.svg" width="49%" alt="IA: Tornado, media"></a>
+<a href="./vulnhub/pluck/writeup.md"><img src="img/tarjetas/vulnhub-pluck.svg" width="49%" alt="Pluck: 1, media"></a>
+<a href="./vulnhub/imf/writeup.md"><img src="img/tarjetas/vulnhub-imf.svg" width="49%" alt="IMF: 1, media"></a>
+<a href="./vulnhub/casino-royale/writeup.md"><img src="img/tarjetas/vulnhub-casino-royale.svg" width="49%" alt="Casino Royale: 1, media"></a>
+<a href="./vulnhub/infovore/writeup.md"><img src="img/tarjetas/vulnhub-infovore.svg" width="49%" alt="Infovore, media"></a>
+<a href="./vulnhub/presidential/writeup.md"><img src="img/tarjetas/vulnhub-presidential.svg" width="49%" alt="Presidential, media/difícil"></a>
+<a href="./vulnhub/symfonos-6.1/writeup.md"><img src="img/tarjetas/vulnhub-symfonos-6-1.svg" width="49%" alt="Symfonos: 6.1, media/difícil"></a>
+</p>
 
-Cajas y entornos completos: reconocimiento, enumeración y una cadena de varios pasos/vulnerabilidades hasta el objetivo final.
+## DockerLabs
+
+<p>
+<a href="./dockerlabs/muy-facil/firsthacking/writeup.md"><img src="img/tarjetas/dockerlabs-muy-facil-firsthacking.svg" width="49%" alt="Firsthacking, muy fácil"></a>
+<a href="./dockerlabs/muy-facil/breakmyssh/writeup.md"><img src="img/tarjetas/dockerlabs-muy-facil-breakmyssh.svg" width="49%" alt="BreakMySSH, muy fácil"></a>
+<a href="./dockerlabs/muy-facil/trust/writeup.md"><img src="img/tarjetas/dockerlabs-muy-facil-trust.svg" width="49%" alt="Trust, muy fácil"></a>
+</p>
+
+## Laboratorios
+
+<p>
+<a href="./file-upload-abuse/writeup.md"><img src="img/tarjetas/file-upload-abuse.svg" width="49%" alt="File Upload Abuse, media"></a>
+<a href="./owasp-crapi/writeup.md"><img src="img/tarjetas/owasp-crapi.svg" width="49%" alt="crAPI, media"></a>
+<a href="./prototype-pollution/writeup.md"><img src="img/tarjetas/prototype-pollution.svg" width="49%" alt="Prototype Pollution, fácil"></a>
+<a href="./transferencia-zona-dns/writeup.md"><img src="img/tarjetas/transferencia-zona-dns.svg" width="49%" alt="DNS Zone Transfer, muy fácil"></a>
+<a href="./mass-assignment-juice-shop/writeup.md"><img src="img/tarjetas/mass-assignment-juice-shop.svg" width="49%" alt="Mass Assignment, fácil"></a>
+<a href="./open-redirect-skf-labs/writeup.md"><img src="img/tarjetas/open-redirect-skf-labs.svg" width="49%" alt="Open Redirect, media"></a>
+<a href="./webdav-enum-explotacion/writeup.md"><img src="img/tarjetas/webdav-enum-explotacion.svg" width="49%" alt="WebDAV Auth Bypass, fácil"></a>
+<a href="./vulnhub/xvwa-xpath-injection/writeup.md"><img src="img/tarjetas/vulnhub-xvwa-xpath-injection.svg" width="49%" alt="XPath Injection (XVWA), fácil"></a>
+<a href="./cors-hijacking/writeup.md"><img src="img/tarjetas/cors-hijacking.svg" width="49%" alt="CORS Hijacking, fácil"></a>
+<a href="./session-puzzling-skf-labs/writeup.md"><img src="img/tarjetas/session-puzzling-skf-labs.svg" width="49%" alt="Session Puzzling, media"></a>
+<a href="./jwt-skf-labs/writeup.md"><img src="img/tarjetas/jwt-skf-labs.svg" width="49%" alt="JWT, fácil"></a>
+<a href="./race-condition-skf-labs/writeup.md"><img src="img/tarjetas/race-condition-skf-labs.svg" width="49%" alt="Race Condition, media"></a>
+<a href="./css-injection-skf-labs/writeup.md"><img src="img/tarjetas/css-injection-skf-labs.svg" width="49%" alt="CSS Injection, fácil"></a>
+<a href="./yaml-deserialization-skf-labs/writeup.md"><img src="img/tarjetas/yaml-deserialization-skf-labs.svg" width="49%" alt="Deserialización YAML, fácil"></a>
+<a href="./des-pickle-skf-labs/writeup.md"><img src="img/tarjetas/des-pickle-skf-labs.svg" width="49%" alt="Deserialización Pickle, fácil"></a>
+<a href="./graphql-skf-labs/writeup.md"><img src="img/tarjetas/graphql-skf-labs.svg" width="49%" alt="GraphQL, media"></a>
+</p>
+<!-- /tarjetas -->
+
+## Buscar por técnica
+
+<details>
+<summary>Abrir la tabla</summary>
 
 | Máquina | Plataforma | Dificultad | Técnicas | Writeup |
-|---------|------------|------------|----------|---------|
-| Firsthacking | DockerLabs | 🟢 Muy fácil | FTP · CVE-2011-2523 · Backdoor vsftpd 2.3.4 · netcat | [writeup](./dockerlabs/muy-facil/firsthacking/writeup.md) |
-| BreakMySSH | DockerLabs | 🟢 Muy fácil | Fuerza bruta SSH · Hydra · Metasploit ssh_login | [writeup](./dockerlabs/muy-facil/breakmyssh/writeup.md) |
-| Trust | DockerLabs | 🟢 Muy fácil | Gobuster · Fuerza bruta SSH · sudo misconfiguration · GTFOBins (vim) | [writeup](./dockerlabs/muy-facil/trust/writeup.md) |
-| SickOs 1.1 | VulnHub | 🟡 Media | Pivoting vía Squid Proxy · Gobuster · Descubrimiento de puertos internos vía proxy · ShellShock (CVE-2014-6271) · Reverse shell | [writeup](./vulnhub/sickos-1.1/writeup.md) |
-| IA: Tornado | VulnHub | 🟡 Media | Gobuster · Info disclosure (listado de directorio Apache + comentario HTML) · SQL Truncation Attack · OS Command Injection · Reverse shell | [writeup](./vulnhub/tornado/writeup.md) |
-| Pluck: 1 | VulnHub | 🟡 Media | LFI (php://filter) · Info disclosure en /etc/passwd · Exfiltración vía TFTP · Claves SSH filtradas · Escape de Pdmenu (GTFOBins vi) · CVE-2016-1531 (Exim SUID) | [writeup](./vulnhub/pluck/writeup.md) |
-| IMF: 1 | VulnHub | 🟡 Media | Decodificación en cadena (JS/base64/QR) · Bypass de login (array en password) · Blind SQLi automatizada · Bypass de WAF (ofuscación hex) · xinetd como root · Buffer overflow (gets) · Shellcode con msfvenom | [writeup](./vulnhub/imf/writeup.md) |
-| Casino Royale: 1 | VulnHub | 🟡 Media | Insecure Cookie Handling · Blind SQLi time-based (pwntools) · Dominio virtual · CSRF (Snowfox CMS) vía ingeniería social por SMTP · XXE (/etc/passwd) · Fuerza bruta FTP (Hydra) · Bypass de subida (.php3) · Webshell · Reutilización de credenciales · SUID con ruta relativa (run.sh) | [writeup](./vulnhub/casino-royale/writeup.md) |
-| File Upload Abuse | File Upload Vulnerability Scenarios | 🟡 Medio | Blacklist de extensión (.php5/.pht) · Bypass Content-Type · MAX_FILE_SIZE · Magic bytes (GIF/JPEG) · Subida de .htaccess · Doble extensión · Gobuster | [writeup](./file-upload-abuse/writeup.md) |
-| crAPI | OWASP crAPI | 🟡 Medio | OTP brute force · Mass Assignment · Business Logic Flaw · NoSQL Injection · BOLA/IDOR | [writeup](./owasp-crapi/writeup.md) |
-| Infovore | VulnHub | 🟡 Media | LFI (parámetro `filename`) · Race condition LFI + phpinfo · Reverse shell · Crackeo de passphrase de clave DSA (ssh2john + John) · Reutilización de credenciales · SSH con clave privada · Escape de contenedor vía grupo docker (SUID bash) | [writeup](./vulnhub/infovore/writeup.md) |
-| Presidential | VulnHub | 🟠 Media/Difícil | gobuster con extensiones de backup · Filtrado de credenciales (config.php.bak) · phpMyAdmin 4.8.1 LFI (CVE-2018-12613) · Envenenamiento de sesión PHP (RCE) · Reverse shell · Crackeo de hash bcrypt (John) · SSH · Abuso de capability cap_dac_read_search (tarS) · Clave SSH privada | [writeup](./vulnhub/presidential/writeup.md) |
-| Symfonos: 6.1 | VulnHub | 🟠 Media/Difícil | Enumeración de usuarios SSH (CVE-2018-15473) · gobuster · XSS almacenada + CSRF (creación de admin) en Flyspray · Filtrado de credenciales de Gitea en ticket · Repos Git privados · preg_replace con modificador /e (RCE) · API en Go (JWT) para inyectar el payload · Webshell · Reverse shell · sudo misconfiguration (go run, GTFOBins) | [writeup](./vulnhub/symfonos-6.1/writeup.md) |
-| Cap | HackTheBox | 🟢 Fácil | IDOR · Credenciales en PCAP · Linux Capabilities | [writeup](./hackthebox/facil/cap/writeup.md) |
-| Lame | HackTheBox | 🟢 Fácil | Samba usermap_script (CVE-2007-2447) · RCE no autenticada · Metasploit | [writeup](./hackthebox/facil/lame/writeup.md) |
-| Blue | HackTheBox | 🟢 Fácil | MS17-010 · EternalBlue · SMBv1 RCE | [writeup](./hackthebox/facil/blue/writeup.md) |
-
----
-
-## 📚 Laboratorios de vulnerabilidades específicas
-
-Ejercicios centrados en una técnica o familia de vulnerabilidad concreta, sin una cadena de explotación completa tipo "caja".
+|---|---|---|---|---|
+| Firsthacking | DockerLabs | Muy fácil | vsftpd 2.3.4 · CVE-2011-2523 · Netcat | [writeup](./dockerlabs/muy-facil/firsthacking/writeup.md) |
+| BreakMySSH | DockerLabs | Muy fácil | Fuerza bruta SSH · Hydra · Metasploit | [writeup](./dockerlabs/muy-facil/breakmyssh/writeup.md) |
+| Trust | DockerLabs | Muy fácil | Gobuster · Hydra · sudo vim | [writeup](./dockerlabs/muy-facil/trust/writeup.md) |
+| SickOs 1.1 | VulnHub | Media | Squid Proxy · ShellShock · Pivoting | [writeup](./vulnhub/sickos-1.1/writeup.md) |
+| IA: Tornado | VulnHub | Media | SQL Truncation · Command Injection | [writeup](./vulnhub/tornado/writeup.md) |
+| Pluck: 1 | VulnHub | Media | LFI · TFTP · Claves SSH · Exim SUID | [writeup](./vulnhub/pluck/writeup.md) |
+| IMF: 1 | VulnHub | Media | SQLi ciega · Bypass de WAF · Buffer overflow | [writeup](./vulnhub/imf/writeup.md) |
+| Casino Royale: 1 | VulnHub | Media | SQLi ciega · CSRF · XXE · Webshell · SUID | [writeup](./vulnhub/casino-royale/writeup.md) |
+| File Upload Abuse | File Upload Scenarios | Media | Extensiones · Magic bytes · .htaccess | [writeup](./file-upload-abuse/writeup.md) |
+| crAPI | OWASP crAPI | Media | BOLA · Mass Assignment · NoSQLi · Fuerza bruta OTP | [writeup](./owasp-crapi/writeup.md) |
+| Infovore | VulnHub | Media | LFI + phpinfo · Race condition · Grupo docker | [writeup](./vulnhub/infovore/writeup.md) |
+| Presidential | VulnHub | Media/Difícil | phpMyAdmin LFI · Sesión PHP · Capabilities | [writeup](./vulnhub/presidential/writeup.md) |
+| Symfonos: 6.1 | VulnHub | Media/Difícil | XSS + CSRF · Gitea · preg_replace /e · sudo go | [writeup](./vulnhub/symfonos-6.1/writeup.md) |
+| Cap | HackTheBox | Fácil | IDOR · Credenciales en PCAP · Capabilities | [writeup](./hackthebox/facil/cap/writeup.md) |
+| Lame | HackTheBox | Fácil | Samba · CVE-2007-2447 · Metasploit | [writeup](./hackthebox/facil/lame/writeup.md) |
+| Blue | HackTheBox | Fácil | EternalBlue · MS17-010 · SMBv1 | [writeup](./hackthebox/facil/blue/writeup.md) |
 
 | Laboratorio | Plataforma | Dificultad | Técnicas | Writeup |
-|---------|------------|------------|----------|---------|
-| Prototype Pollution | Skf-labs | 🟢 Fácil | Prototype Pollution · Burp Suite · Node.js `_.merge` inseguro | [writeup](./prototype-pollution/writeup.md) |
-| DNS Zone Transfer | Vulhub | 🟢 Muy fácil | Transferencia de zona DNS (AXFR) · dig · Enumeración DNS · BIND sin allow-transfer | [writeup](./transferencia-zona-dns/writeup.md) |
-| Mass Assignment | OWASP Juice Shop | 🟢 Fácil | Mass Assignment · Burp Repeater · API abuse (campo `role` no filtrado) | [writeup](./mass-assignment-juice-shop/writeup.md) |
-| Open Redirect | Skf-labs | 🟡 Media | Open Redirect (CWE-601) · Bypass de filtros "." y "/" · WHATWG URL parsing · Burp Repeater | [writeup](./open-redirect-skf-labs/writeup.md) |
-| WebDAV Auth Bypass | bytemark/webdav (BytemarkHosting) | 🟢 Fácil | WebDAV · Digest Auth · Fuerza bruta (davtest + rockyou) · cadaver · Escritura arbitraria de ficheros | [writeup](./webdav-enum-explotacion/writeup.md) |
-| XVWA — XPATH Injection | VulnHub | 🟢 Fácil | XPath Injection · Burp Suite · Extracción ciega de datos (blind) · Automatización en Python (requests) | [writeup](./vulnhub/xvwa-xpath-injection/writeup.md) |
-| CORS Hijacking | Skf-labs | 🟢 Fácil | CORS misconfiguration · Access-Control-Allow-Origin: * + Credentials: true · Burp Repeater · Exfiltración vía XHR withCredentials | [writeup](./cors-hijacking/writeup.md) |
-| Session Puzzling | Skf-labs | 🟡 Media | Session Puzzling · JWT (decodificación de claims) · Burp Suite · Reutilización de cookie de sesión entre flujos (forgot-password → dashboard) | [writeup](./session-puzzling-skf-labs/writeup.md) |
-| JWT | Skf-labs | 🟢 Fácil | JWT · alg NONE/NULL cipher bypass · Forja manual de token sin firma · Fuerza bruta de secreto débil HS256 · jwt.io | [writeup](./jwt-skf-labs/writeup.md) |
-| Race Condition | Skf-labs | 🟡 Media | TOCTOU race condition · OS Command Injection · Reverse shell · Condición de carrera en escritura/lectura de fichero compartido · Burp Repeater | [writeup](./race-condition-skf-labs/writeup.md) |
-| CSS Injection (CSSI) | Skf-labs | 🟢 Fácil | CSS Injection · Escape de bloque `<style>` (`}</style>`) · XSS reflejado · view-source | [writeup](./css-injection-skf-labs/writeup.md) |
-| Deserialización YAML (RCE) | Skf-labs | 🟢 Fácil | Deserialización insegura de YAML (PyYAML `yaml.load()` sin SafeLoader) · Payload `!!python/object/apply:subprocess.check_output` · Decodificación de parámetro Base64 · RCE | [writeup](./yaml-deserialization-skf-labs/writeup.md) |
-| Deserialización Pickle (RCE) | Skf-labs | 🟢 Fácil | Deserialización insegura de Pickle (`pickle.load()`) · Payload con `__reduce__` + `os.system` · Codificación hexadecimal · Reverse shell | [writeup](./des-pickle-skf-labs/writeup.md) |
-| GraphQL — IDOR, Introspection & Mutations | Skf-labs | 🟡 Media | GraphQL IDOR · Introspección de schema (`__schema`) · GraphQL Voyager · Abuso de mutación (`author_id` no validado) · Burp Suite · gobuster | [writeup](./graphql-skf-labs/writeup.md) |
+|---|---|---|---|---|
+| Prototype Pollution | Skf-labs | Fácil | Node.js · `_.merge` · Burp Suite | [writeup](./prototype-pollution/writeup.md) |
+| DNS Zone Transfer | Vulhub | Muy fácil | AXFR · dig · BIND | [writeup](./transferencia-zona-dns/writeup.md) |
+| Mass Assignment | OWASP Juice Shop | Fácil | API · Campo role · Burp Repeater | [writeup](./mass-assignment-juice-shop/writeup.md) |
+| Open Redirect | Skf-labs | Media | CWE-601 · Bypass de filtros · Burp | [writeup](./open-redirect-skf-labs/writeup.md) |
+| WebDAV Auth Bypass | Docker | Fácil | davtest · cadaver · Fuerza bruta | [writeup](./webdav-enum-explotacion/writeup.md) |
+| XPath Injection (XVWA) | VulnHub | Fácil | XPath ciega · Python · Burp Suite | [writeup](./vulnhub/xvwa-xpath-injection/writeup.md) |
+| CORS Hijacking | Skf-labs | Fácil | CORS · XHR con credenciales · Burp | [writeup](./cors-hijacking/writeup.md) |
+| Session Puzzling | Skf-labs | Media | Cookies de sesión · JWT · Burp Suite | [writeup](./session-puzzling-skf-labs/writeup.md) |
+| JWT | Skf-labs | Fácil | alg none · Secreto débil HS256 | [writeup](./jwt-skf-labs/writeup.md) |
+| Race Condition | Skf-labs | Media | TOCTOU · Command Injection | [writeup](./race-condition-skf-labs/writeup.md) |
+| CSS Injection | Skf-labs | Fácil | Escape de style · XSS reflejado | [writeup](./css-injection-skf-labs/writeup.md) |
+| Deserialización YAML | Skf-labs | Fácil | PyYAML · Base64 · RCE | [writeup](./yaml-deserialization-skf-labs/writeup.md) |
+| Deserialización Pickle | Skf-labs | Fácil | pickle.load · `__reduce__` · RCE | [writeup](./des-pickle-skf-labs/writeup.md) |
+| GraphQL | Skf-labs | Media | Introspección · IDOR · Mutaciones | [writeup](./graphql-skf-labs/writeup.md) |
 
----
- 
-## 📝 Estructura de writeups
- 
-Todos los writeups siguen esta plantilla:
- 
-```
-## Reconocimiento
-## Enumeración web      ← solo si aplica
-## Acceso inicial
-## Escalada de privilegios
-## Lecciones aprendidas
-### Desde el punto de vista del atacante
-### Desde el punto de vista del defensor
-```
- 
----
- 
-## 🛠️ Herramientas habituales
- 
-`nmap` `gobuster` `hydra` `netcat` `Metasploit` `Burp Suite` `searchsploit`  
-`sudo -l` `linpeas` `GTFOBins` `John the Ripper` `Impacket`
- 
----
- 
-## 📚 Recursos útiles
- 
-- [GTFOBins](https://gtfobins.github.io) — escalada de privilegios Linux
-- [HackTricks](https://book.hacktricks.xyz) — referencia general de pentesting
-- [RevShells](https://www.revshells.com) — generador de reverse shells
-- [ExploitDB](https://www.exploit-db.com) — base de datos de exploits
+</details>
+
+Todo está hecho en máquinas y laboratorios pensados para practicar. No lo pruebes en sistemas que no sean tuyos o sin permiso.

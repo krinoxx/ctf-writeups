@@ -1,4 +1,7 @@
 # IMF: 1 — VulnHub
+
+<img src="../../img/writeups/vulnhub-imf.svg" width="100%" alt="IMF: 1">
+
 **Dificultad:** Beginner/Moderate | **SO:** Linux | **Fecha:** 27/11/2026 | **Autor:** krinoxx | **Plataforma:** [VulnHub (Geckom)](https://www.vulnhub.com/entry/imf-1,162/)
 
 ## Índice

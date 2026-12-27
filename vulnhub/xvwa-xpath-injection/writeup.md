@@ -1,4 +1,7 @@
 # XVWA — XPATH Injection — VulnHub
+
+<img src="../../img/writeups/vulnhub-xvwa-xpath-injection.svg" width="100%" alt="XPath Injection (XVWA)">
+
 **Dificultad:** Fácil | **SO:** Ubuntu 14.04.5 LTS | **Fecha:** 13/10/2026 | **Autor:** krinoxx | **Plataforma:** [Xtreme Vulnerable Web Application (XVWA): 1 (VulnHub)](https://www.vulnhub.com/entry/xtreme-vulnerable-web-application-xvwa-1,209/)
 
 ## Índice

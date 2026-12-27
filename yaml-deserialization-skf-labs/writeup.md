@@ -1,4 +1,7 @@
 # Deserialización YAML en Python (RCE) — skf-labs
+
+<img src="../img/writeups/yaml-deserialization-skf-labs.svg" width="100%" alt="Deserialización YAML">
+
 **Dificultad:** Fácil | **SO:** Linux (Arch Linux, entorno local) | **Fecha:** 20/10/2026 | **Autor:** krinoxx | **Plataforma:** [skf-labs (blabla1337)](https://github.com/blabla1337/skf-labs)
 
 ## Índice

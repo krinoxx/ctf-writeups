@@ -1,5 +1,7 @@
 # Casino Royale: 1 — VulnHub
 
+<img src="../../img/writeups/vulnhub-casino-royale.svg" width="100%" alt="Casino Royale: 1">
+
 **Dificultad:** Intermediate | **SO:** Linux (Debian) | **Fecha:** 2026-11-30 | **Autor:** krinoxx | **Plataforma:** [VulnHub (creosote)](https://www.vulnhub.com/entry/casino-royale-1,287/)
 
 Máquina temática de James Bond en la que encadenamos un fallo de cookies inseguras, una inyección SQL a ciegas, un pivote de dominio virtual, un **CSRF disparado por ingeniería social vía SMTP**, una **inyección XXE**, fuerza bruta a FTP y, finalmente, una escalada de privilegios a través de un binario SUID que carga un script por ruta relativa.

@@ -1,5 +1,7 @@
 # SickOs: 1.1 — VulnHub
 
+<img src="../../img/writeups/vulnhub-sickos-1-1.svg" width="100%" alt="SickOs 1.1">
+
 **Dificultad:** Media | **SO:** Linux (Ubuntu 12.04 LTS) | **Fecha:** 07/10/2026 | **Autor:** krinoxx | **Plataforma:** [SickOs: 1.1 (D4rk)](https://www.vulnhub.com/entry/sickos-11,132/) — VulnHub
 
 ## Índice

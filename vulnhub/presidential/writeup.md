@@ -1,6 +1,8 @@
 # Presidential — VulnHub
 
-**Dificultad:** 🟠 Media/Difícil | **SO:** Linux (CentOS) | **Fecha:** 07/12/2026 | **Autor:** krinoxx | **Plataforma:** [VulnHub](https://www.vulnhub.com/entry/presidential-1,500/)
+<img src="../../img/writeups/vulnhub-presidential.svg" width="100%" alt="Presidential">
+
+**Dificultad:** Media/Difícil | **SO:** Linux (CentOS) | **Fecha:** 07/12/2026 | **Autor:** krinoxx | **Plataforma:** [VulnHub](https://www.vulnhub.com/entry/presidential-1,500/)
 
 Máquina ambientada en un sitio de registro electoral ("Ontario Election Services"). La cadena arranca con enumeración web clásica (gobuster con extensiones), un **backup de configuración** (`config.php.bak`) que filtra credenciales de MySQL, acceso a **phpMyAdmin 4.8.1** y una **LFI (CVE-2018-12613)** que se usa dos veces: primero para leer ficheros del sistema y luego para convertir la LFI en **RCE envenenando la sesión de PHP** con un payload inyectado desde el propio phpMyAdmin. Ya con shell como `apache`, una base de datos con un hash de contraseña y John the Ripper dan acceso SSH como `admin`, y una capability mal puesta en un binario (`tarS` con `cap_dac_read_search`) permite leer `/etc/shadow` y una clave SSH que termina en acceso root.
 

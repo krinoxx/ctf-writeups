@@ -1,4 +1,7 @@
 # CSS Injection (CSSI) — skf-labs
+
+<img src="../img/writeups/css-injection-skf-labs.svg" width="100%" alt="CSS Injection">
+
 **Dificultad:** Fácil | **SO:** Linux (Arch Linux, entorno local) | **Fecha:** 19/10/2026 | **Autor:** krinoxx | **Plataforma:** [skf-labs (blabla1337)](https://github.com/blabla1337/skf-labs)
 
 ## Índice
