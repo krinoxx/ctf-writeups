@@ -13,10 +13,10 @@ El objetivo no es solo llegar a root — es entender el *por qué* de cada paso.
 |------------|-----------|
 | DockerLabs | 3 |
 | The Hacker Labs | 0 |
-| HackTheBox | 2 |
+| HackTheBox | 3 |
 | VulnHub | 9 |
 | Otras | 15 |
-| **Total** | **29** |
+| **Total** | **30** |
 
 ---
 
@@ -41,6 +41,7 @@ Cajas y entornos completos: reconocimiento, enumeración y una cadena de varios 
 | Symfonos: 6.1 | VulnHub | 🟠 Media/Difícil | Enumeración de usuarios SSH (CVE-2018-15473) · gobuster · XSS almacenada + CSRF (creación de admin) en Flyspray · Filtrado de credenciales de Gitea en ticket · Repos Git privados · preg_replace con modificador /e (RCE) · API en Go (JWT) para inyectar el payload · Webshell · Reverse shell · sudo misconfiguration (go run, GTFOBins) | [writeup](./vulnhub/symfonos-6.1/writeup.md) |
 | Cap | HackTheBox | 🟢 Fácil | IDOR · Credenciales en PCAP · Linux Capabilities | [writeup](./hackthebox/facil/cap/writeup.md) |
 | Lame | HackTheBox | 🟢 Fácil | Samba usermap_script (CVE-2007-2447) · RCE no autenticada · Metasploit | [writeup](./hackthebox/facil/lame/writeup.md) |
+| Blue | HackTheBox | 🟢 Fácil | MS17-010 · EternalBlue · SMBv1 RCE | [writeup](./hackthebox/facil/blue/writeup.md) |
 
 ---
 
