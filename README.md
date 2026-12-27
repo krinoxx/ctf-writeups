@@ -13,6 +13,7 @@ Pincha en una tarjeta para abrir su writeup. Si buscas una técnica concreta, ab
 <a href="./hackthebox/facil/cap/writeup.md"><img src="img/tarjetas/hackthebox-facil-cap.svg" width="49%" alt="Cap, fácil"></a>
 <a href="./hackthebox/facil/lame/writeup.md"><img src="img/tarjetas/hackthebox-facil-lame.svg" width="49%" alt="Lame, fácil"></a>
 <a href="./hackthebox/facil/blue/writeup.md"><img src="img/tarjetas/hackthebox-facil-blue.svg" width="49%" alt="Blue, fácil"></a>
+<a href="./hackthebox/facil/legacy/writeup.md"><img src="img/tarjetas/hackthebox-facil-legacy.svg" width="49%" alt="Legacy, fácil"></a>
 </p>
 
 ## VulnHub
@@ -81,6 +82,7 @@ Pincha en una tarjeta para abrir su writeup. Si buscas una técnica concreta, ab
 | Cap | HackTheBox | Fácil | IDOR · Credenciales en PCAP · Capabilities | [writeup](./hackthebox/facil/cap/writeup.md) |
 | Lame | HackTheBox | Fácil | Samba · CVE-2007-2447 · Metasploit | [writeup](./hackthebox/facil/lame/writeup.md) |
 | Blue | HackTheBox | Fácil | EternalBlue · MS17-010 · SMBv1 | [writeup](./hackthebox/facil/blue/writeup.md) |
+| Legacy | HackTheBox | Fácil | MS08-067 · SMB · Metasploit | [writeup](./hackthebox/facil/legacy/writeup.md) |
 
 | Laboratorio | Plataforma | Dificultad | Técnicas | Writeup |
 |---|---|---|---|---|
