@@ -57,7 +57,7 @@ Aparecen dos resultados para **"vsftpd 2.3.4 - Backdoor Command Execution"** (un
 
 Se arranca Metasploit y se carga el exploit del backdoor de vsftpd 2.3.4 contra el objetivo.
 
-#### Captura 04 — msfconsole -q arrancando y cargando exploit/unix/ftp/vsftpd_234_backdoor
+#### Captura 04 — msfconsole -q arrancando Metasploit
 
 <img src="capturas/04-msfconsole-inicio.png" width="100%">
 
