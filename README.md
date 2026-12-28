@@ -14,6 +14,7 @@ Pincha en una tarjeta para abrir su writeup. Si buscas una técnica concreta, ab
 <a href="./hackthebox/facil/lame/writeup.md"><img src="img/tarjetas/hackthebox-facil-lame.svg" width="49%" alt="Lame, fácil"></a>
 <a href="./hackthebox/facil/blue/writeup.md"><img src="img/tarjetas/hackthebox-facil-blue.svg" width="49%" alt="Blue, fácil"></a>
 <a href="./hackthebox/facil/legacy/writeup.md"><img src="img/tarjetas/hackthebox-facil-legacy.svg" width="49%" alt="Legacy, fácil"></a>
+<a href="./hackthebox/facil/jerry/writeup.md"><img src="img/tarjetas/hackthebox-facil-jerry.svg" width="49%" alt="Jerry, fácil"></a>
 </p>
 
 ## VulnHub
@@ -83,6 +84,7 @@ Pincha en una tarjeta para abrir su writeup. Si buscas una técnica concreta, ab
 | Lame | HackTheBox | Fácil | Samba · CVE-2007-2447 · Metasploit | [writeup](./hackthebox/facil/lame/writeup.md) |
 | Blue | HackTheBox | Fácil | EternalBlue · MS17-010 · SMBv1 | [writeup](./hackthebox/facil/blue/writeup.md) |
 | Legacy | HackTheBox | Fácil | MS08-067 · SMB · Metasploit | [writeup](./hackthebox/facil/legacy/writeup.md) |
+| Jerry | HackTheBox | Fácil | Default creds · Tomcat Manager · WAR RCE | [writeup](./hackthebox/facil/jerry/writeup.md) |
 
 | Laboratorio | Plataforma | Dificultad | Técnicas | Writeup |
 |---|---|---|---|---|
