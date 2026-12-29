@@ -43,22 +43,22 @@ Pincha en una tarjeta para abrir su writeup. Si buscas una técnica concreta, ab
 ## Laboratorios
 
 <p>
-<a href="./file-upload-abuse/writeup.md"><img src="img/tarjetas/file-upload-abuse.svg" width="49%" alt="File Upload Abuse, media"></a>
-<a href="./owasp-crapi/writeup.md"><img src="img/tarjetas/owasp-crapi.svg" width="49%" alt="crAPI, media"></a>
-<a href="./prototype-pollution/writeup.md"><img src="img/tarjetas/prototype-pollution.svg" width="49%" alt="Prototype Pollution, fácil"></a>
-<a href="./transferencia-zona-dns/writeup.md"><img src="img/tarjetas/transferencia-zona-dns.svg" width="49%" alt="DNS Zone Transfer, muy fácil"></a>
-<a href="./mass-assignment-juice-shop/writeup.md"><img src="img/tarjetas/mass-assignment-juice-shop.svg" width="49%" alt="Mass Assignment, fácil"></a>
-<a href="./open-redirect-skf-labs/writeup.md"><img src="img/tarjetas/open-redirect-skf-labs.svg" width="49%" alt="Open Redirect, media"></a>
-<a href="./webdav-enum-explotacion/writeup.md"><img src="img/tarjetas/webdav-enum-explotacion.svg" width="49%" alt="WebDAV Auth Bypass, fácil"></a>
-<a href="./vulnhub/xvwa-xpath-injection/writeup.md"><img src="img/tarjetas/vulnhub-xvwa-xpath-injection.svg" width="49%" alt="XPath Injection (XVWA), fácil"></a>
-<a href="./cors-hijacking/writeup.md"><img src="img/tarjetas/cors-hijacking.svg" width="49%" alt="CORS Hijacking, fácil"></a>
-<a href="./session-puzzling-skf-labs/writeup.md"><img src="img/tarjetas/session-puzzling-skf-labs.svg" width="49%" alt="Session Puzzling, media"></a>
-<a href="./jwt-skf-labs/writeup.md"><img src="img/tarjetas/jwt-skf-labs.svg" width="49%" alt="JWT, fácil"></a>
-<a href="./race-condition-skf-labs/writeup.md"><img src="img/tarjetas/race-condition-skf-labs.svg" width="49%" alt="Race Condition, media"></a>
-<a href="./css-injection-skf-labs/writeup.md"><img src="img/tarjetas/css-injection-skf-labs.svg" width="49%" alt="CSS Injection, fácil"></a>
-<a href="./yaml-deserialization-skf-labs/writeup.md"><img src="img/tarjetas/yaml-deserialization-skf-labs.svg" width="49%" alt="Deserialización YAML, fácil"></a>
-<a href="./des-pickle-skf-labs/writeup.md"><img src="img/tarjetas/des-pickle-skf-labs.svg" width="49%" alt="Deserialización Pickle, fácil"></a>
-<a href="./graphql-skf-labs/writeup.md"><img src="img/tarjetas/graphql-skf-labs.svg" width="49%" alt="GraphQL, media"></a>
+<a href="./laboratorios/file-upload-abuse/writeup.md"><img src="img/tarjetas/laboratorios-file-upload-abuse.svg" width="49%" alt="File Upload Abuse, media"></a>
+<a href="./laboratorios/owasp-crapi/writeup.md"><img src="img/tarjetas/laboratorios-owasp-crapi.svg" width="49%" alt="crAPI, media"></a>
+<a href="./laboratorios/prototype-pollution/writeup.md"><img src="img/tarjetas/laboratorios-prototype-pollution.svg" width="49%" alt="Prototype Pollution, fácil"></a>
+<a href="./laboratorios/transferencia-zona-dns/writeup.md"><img src="img/tarjetas/laboratorios-transferencia-zona-dns.svg" width="49%" alt="DNS Zone Transfer, muy fácil"></a>
+<a href="./laboratorios/mass-assignment-juice-shop/writeup.md"><img src="img/tarjetas/laboratorios-mass-assignment-juice-shop.svg" width="49%" alt="Mass Assignment, fácil"></a>
+<a href="./laboratorios/open-redirect-skf-labs/writeup.md"><img src="img/tarjetas/laboratorios-open-redirect-skf-labs.svg" width="49%" alt="Open Redirect, media"></a>
+<a href="./laboratorios/webdav-enum-explotacion/writeup.md"><img src="img/tarjetas/laboratorios-webdav-enum-explotacion.svg" width="49%" alt="WebDAV Auth Bypass, fácil"></a>
+<a href="./laboratorios/xvwa-xpath-injection/writeup.md"><img src="img/tarjetas/laboratorios-xvwa-xpath-injection.svg" width="49%" alt="XPath Injection (XVWA), fácil"></a>
+<a href="./laboratorios/cors-hijacking/writeup.md"><img src="img/tarjetas/laboratorios-cors-hijacking.svg" width="49%" alt="CORS Hijacking, fácil"></a>
+<a href="./laboratorios/session-puzzling-skf-labs/writeup.md"><img src="img/tarjetas/laboratorios-session-puzzling-skf-labs.svg" width="49%" alt="Session Puzzling, media"></a>
+<a href="./laboratorios/jwt-skf-labs/writeup.md"><img src="img/tarjetas/laboratorios-jwt-skf-labs.svg" width="49%" alt="JWT, fácil"></a>
+<a href="./laboratorios/race-condition-skf-labs/writeup.md"><img src="img/tarjetas/laboratorios-race-condition-skf-labs.svg" width="49%" alt="Race Condition, media"></a>
+<a href="./laboratorios/css-injection-skf-labs/writeup.md"><img src="img/tarjetas/laboratorios-css-injection-skf-labs.svg" width="49%" alt="CSS Injection, fácil"></a>
+<a href="./laboratorios/yaml-deserialization-skf-labs/writeup.md"><img src="img/tarjetas/laboratorios-yaml-deserialization-skf-labs.svg" width="49%" alt="Deserialización YAML, fácil"></a>
+<a href="./laboratorios/des-pickle-skf-labs/writeup.md"><img src="img/tarjetas/laboratorios-des-pickle-skf-labs.svg" width="49%" alt="Deserialización Pickle, fácil"></a>
+<a href="./laboratorios/graphql-skf-labs/writeup.md"><img src="img/tarjetas/laboratorios-graphql-skf-labs.svg" width="49%" alt="GraphQL, media"></a>
 </p>
 <!-- /tarjetas -->
 
@@ -77,8 +77,8 @@ Pincha en una tarjeta para abrir su writeup. Si buscas una técnica concreta, ab
 | Pluck: 1 | VulnHub | Media | LFI · TFTP · Claves SSH · Exim SUID | [writeup](./vulnhub/pluck/writeup.md) |
 | IMF: 1 | VulnHub | Media | SQLi ciega · Bypass de WAF · Buffer overflow | [writeup](./vulnhub/imf/writeup.md) |
 | Casino Royale: 1 | VulnHub | Media | SQLi ciega · CSRF · XXE · Webshell · SUID | [writeup](./vulnhub/casino-royale/writeup.md) |
-| File Upload Abuse | File Upload Scenarios | Media | Extensiones · Magic bytes · .htaccess | [writeup](./file-upload-abuse/writeup.md) |
-| crAPI | OWASP crAPI | Media | BOLA · Mass Assignment · NoSQLi · Fuerza bruta OTP | [writeup](./owasp-crapi/writeup.md) |
+| File Upload Abuse | File Upload Scenarios | Media | Extensiones · Magic bytes · .htaccess | [writeup](./laboratorios/file-upload-abuse/writeup.md) |
+| crAPI | OWASP crAPI | Media | BOLA · Mass Assignment · NoSQLi · Fuerza bruta OTP | [writeup](./laboratorios/owasp-crapi/writeup.md) |
 | Infovore | VulnHub | Media | LFI + phpinfo · Race condition · Grupo docker | [writeup](./vulnhub/infovore/writeup.md) |
 | Presidential | VulnHub | Media/Difícil | phpMyAdmin LFI · Sesión PHP · Capabilities | [writeup](./vulnhub/presidential/writeup.md) |
 | Symfonos: 6.1 | VulnHub | Media/Difícil | XSS + CSRF · Gitea · preg_replace /e · sudo go | [writeup](./vulnhub/symfonos-6.1/writeup.md) |
@@ -92,20 +92,20 @@ Pincha en una tarjeta para abrir su writeup. Si buscas una técnica concreta, ab
 
 | Laboratorio | Plataforma | Dificultad | Técnicas | Writeup |
 |---|---|---|---|---|
-| Prototype Pollution | Skf-labs | Fácil | Node.js · `_.merge` · Burp Suite | [writeup](./prototype-pollution/writeup.md) |
-| DNS Zone Transfer | Vulhub | Muy fácil | AXFR · dig · BIND | [writeup](./transferencia-zona-dns/writeup.md) |
-| Mass Assignment | OWASP Juice Shop | Fácil | API · Campo role · Burp Repeater | [writeup](./mass-assignment-juice-shop/writeup.md) |
-| Open Redirect | Skf-labs | Media | CWE-601 · Bypass de filtros · Burp | [writeup](./open-redirect-skf-labs/writeup.md) |
-| WebDAV Auth Bypass | Docker | Fácil | davtest · cadaver · Fuerza bruta | [writeup](./webdav-enum-explotacion/writeup.md) |
-| XPath Injection (XVWA) | VulnHub | Fácil | XPath ciega · Python · Burp Suite | [writeup](./vulnhub/xvwa-xpath-injection/writeup.md) |
-| CORS Hijacking | Skf-labs | Fácil | CORS · XHR con credenciales · Burp | [writeup](./cors-hijacking/writeup.md) |
-| Session Puzzling | Skf-labs | Media | Cookies de sesión · JWT · Burp Suite | [writeup](./session-puzzling-skf-labs/writeup.md) |
-| JWT | Skf-labs | Fácil | alg none · Secreto débil HS256 | [writeup](./jwt-skf-labs/writeup.md) |
-| Race Condition | Skf-labs | Media | TOCTOU · Command Injection | [writeup](./race-condition-skf-labs/writeup.md) |
-| CSS Injection | Skf-labs | Fácil | Escape de style · XSS reflejado | [writeup](./css-injection-skf-labs/writeup.md) |
-| Deserialización YAML | Skf-labs | Fácil | PyYAML · Base64 · RCE | [writeup](./yaml-deserialization-skf-labs/writeup.md) |
-| Deserialización Pickle | Skf-labs | Fácil | pickle.load · `__reduce__` · RCE | [writeup](./des-pickle-skf-labs/writeup.md) |
-| GraphQL | Skf-labs | Media | Introspección · IDOR · Mutaciones | [writeup](./graphql-skf-labs/writeup.md) |
+| Prototype Pollution | Skf-labs | Fácil | Node.js · `_.merge` · Burp Suite | [writeup](./laboratorios/prototype-pollution/writeup.md) |
+| DNS Zone Transfer | Vulhub | Muy fácil | AXFR · dig · BIND | [writeup](./laboratorios/transferencia-zona-dns/writeup.md) |
+| Mass Assignment | OWASP Juice Shop | Fácil | API · Campo role · Burp Repeater | [writeup](./laboratorios/mass-assignment-juice-shop/writeup.md) |
+| Open Redirect | Skf-labs | Media | CWE-601 · Bypass de filtros · Burp | [writeup](./laboratorios/open-redirect-skf-labs/writeup.md) |
+| WebDAV Auth Bypass | Docker | Fácil | davtest · cadaver · Fuerza bruta | [writeup](./laboratorios/webdav-enum-explotacion/writeup.md) |
+| XPath Injection (XVWA) | VulnHub | Fácil | XPath ciega · Python · Burp Suite | [writeup](./laboratorios/xvwa-xpath-injection/writeup.md) |
+| CORS Hijacking | Skf-labs | Fácil | CORS · XHR con credenciales · Burp | [writeup](./laboratorios/cors-hijacking/writeup.md) |
+| Session Puzzling | Skf-labs | Media | Cookies de sesión · JWT · Burp Suite | [writeup](./laboratorios/session-puzzling-skf-labs/writeup.md) |
+| JWT | Skf-labs | Fácil | alg none · Secreto débil HS256 | [writeup](./laboratorios/jwt-skf-labs/writeup.md) |
+| Race Condition | Skf-labs | Media | TOCTOU · Command Injection | [writeup](./laboratorios/race-condition-skf-labs/writeup.md) |
+| CSS Injection | Skf-labs | Fácil | Escape de style · XSS reflejado | [writeup](./laboratorios/css-injection-skf-labs/writeup.md) |
+| Deserialización YAML | Skf-labs | Fácil | PyYAML · Base64 · RCE | [writeup](./laboratorios/yaml-deserialization-skf-labs/writeup.md) |
+| Deserialización Pickle | Skf-labs | Fácil | pickle.load · `__reduce__` · RCE | [writeup](./laboratorios/des-pickle-skf-labs/writeup.md) |
+| GraphQL | Skf-labs | Media | Introspección · IDOR · Mutaciones | [writeup](./laboratorios/graphql-skf-labs/writeup.md) |
 
 </details>
 
