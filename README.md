@@ -16,6 +16,7 @@ Pincha en una tarjeta para abrir su writeup. Si buscas una técnica concreta, ab
 <a href="./hackthebox/facil/legacy/writeup.md"><img src="img/tarjetas/hackthebox-facil-legacy.svg" width="49%" alt="Legacy, fácil"></a>
 <a href="./hackthebox/facil/jerry/writeup.md"><img src="img/tarjetas/hackthebox-facil-jerry.svg" width="49%" alt="Jerry, fácil"></a>
 <a href="./hackthebox/facil/shocker/writeup.md"><img src="img/tarjetas/hackthebox-facil-shocker.svg" width="49%" alt="Shocker, fácil"></a>
+<a href="./hackthebox/facil/bashed/writeup.md"><img src="img/tarjetas/hackthebox-facil-bashed.svg" width="49%" alt="Bashed, fácil"></a>
 </p>
 
 ## VulnHub
@@ -87,6 +88,7 @@ Pincha en una tarjeta para abrir su writeup. Si buscas una técnica concreta, ab
 | Legacy | HackTheBox | Fácil | MS08-067 · SMB · Metasploit | [writeup](./hackthebox/facil/legacy/writeup.md) |
 | Jerry | HackTheBox | Fácil | Default creds · Tomcat Manager · WAR RCE | [writeup](./hackthebox/facil/jerry/writeup.md) |
 | Shocker | HackTheBox | Fácil | Shellshock · CGI · sudo perl | [writeup](./hackthebox/facil/shocker/writeup.md) |
+| Bashed | HackTheBox | Fácil | Web shell · sudo misconfig · cron abuse | [writeup](./hackthebox/facil/bashed/writeup.md) |
 
 | Laboratorio | Plataforma | Dificultad | Técnicas | Writeup |
 |---|---|---|---|---|
