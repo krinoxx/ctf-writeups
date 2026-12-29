@@ -7,6 +7,8 @@
 Máquina fácil de HackTheBox que gira en torno a **Shellshock** (CVE-2014-6271), una vulnerabilidad clásica en Bash explotable a través de un script CGI en Apache. El acceso inicial se consigue inyectando un comando en la cabecera `User-Agent` de una petición HTTP contra un script bash expuesto en `/cgi-bin/`, obteniendo así una shell como el usuario `shelly`. La escalada a `root` es inmediata gracias a un permiso `sudo` mal configurado que permite ejecutar `/usr/bin/perl` sin contraseña.
 
 > 🔴 Esta máquina se resolvió en directo en Twitch: **[twitch.tv/krinoxx3](https://twitch.tv/krinoxx3)**. Sígueme para no perderte los próximos directos resolviendo máquinas.
+>
+> 🎥 Vídeo completo en YouTube: **[Shocker — de cero a root](https://youtu.be/8hzSnZHj5jE)**.
 
 ## Índice
 - [Reconocimiento](#reconocimiento)
